@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>BODMAS Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>BODMAS Game </h1>
+
+    <div class="question-box">
+      <h2 id="question">2 + 3 × 4</h2>
+      <p>Select which operation should be solved first:</p>
+    </div>
+
+    <div class="buttons">
+      <button onclick="checkAnswer('add')">Addition (+)</button>
+      <button onclick="checkAnswer('sub')">Subtraction (-)</button>
+      <button onclick="checkAnswer('mul')">Multiplication (×)</button>
+      <button onclick="checkAnswer('div')">Division (÷)</button>
+    </div>
+
+    <h3 id="result"></h3>
+    <h3>Score: <span id="score">0</span></h3>
+
+    <button onclick="nextQuestion()" class="next-btn">Next Question</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

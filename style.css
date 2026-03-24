@@ -1,0 +1,40 @@
+body {
+  font-family: Arial;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  text-align: center;
+  color: white;
+}
+
+.container {
+  margin-top: 100px;
+}
+
+.question-box {
+  background: white;
+  color: black;
+  padding: 20px;
+  border-radius: 10px;
+  display: inline-block;
+}
+
+.buttons {
+  margin-top: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+.next-btn {
+  background: yellow;
+  color: black;
+}
